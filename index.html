@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livraria Aurora - Catálogo de Livros</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<base target="_blank">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-book-open"></i>
+                    <span>Livraria Aurora</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link active">Início</a></li>
+                    <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
+                    <li><a href="#destaques" class="nav-link">Destaques</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                    <button class="cart-btn">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                    <button class="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <span class="hero-tag">Descubra Novos Mundos</span>
+            <h1 class="hero-title">Sua Próxima Grande <br><span>História</span> Começa Aqui</h1>
+            <p class="hero-text">Explore nosso catálogo curado com os melhores títulos de ficção, não-ficção e literatura clássica.</p>
+            <div class="hero-buttons">
+                <a href="#catalogo" class="btn btn-primary">Explorar Catálogo</a>
+                <a href="#destaques" class="btn btn-secondary">Ver Destaques</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-book">
+                <div class="book-spine"></div>
+                <div class="book-cover">
+                    <div class="book-pattern"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">15K+</span>
+                    <span class="stat-label">Livros Disponíveis</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Autores</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">50K+</span>
+                    <span class="stat-label">Leitores</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">4.9</span>
+                    <span class="stat-label">Avaliação Média</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section class="catalog" id="catalogo">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Catálogo</span>
+                <h2 class="section-title">Nossos Livros</h2>
+                <p class="section-text">Encontre o livro perfeito para sua próxima leitura</p>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="ficcao">Ficção</button>
+                <button class="filter-btn" data-filter="nao-ficcao">Não-Ficção</button>
+                <button class="filter-btn" data-filter="classicos">Clássicos</button>
+                <button class="filter-btn" data-filter="tecnologia">Tecnologia</button>
+            </div>
+
+            <div class="books-grid">
+                <!-- Book 1 -->
+                <article class="book-card" data-category="ficcao">
+                    <div class="book-badge">Novo</div>
+                    <div class="book-image">
+                        <img src="pequeno.jpg">
+                        <div class="book-placeholder fiction-1">
+                            <span>O Pequeno Príncipe</span>
+                        </div>
+                        <div class="book-overlay">
+                            <button class="add-to-cart" data-title="O Pequeno Príncipe" data-price="39.90">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                            <button class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Ficção</span>
+                        <h3 class="book-title">O Pequeno Príncipe</h3>
+                        <p class="book-author">Antoine de Saint-Exupéry</p>
+                        <div class="book-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.9)</span>
+                        </div>
+                        <div class="book-footer">
+                            <span class="book-price">R$ 39,90</span>
+                            <span class="book-status available">Em estoque</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Book 2 -->
+                <article class="book-card" data-category="nao-ficcao">
+                    <div class="book-image">
+                        <div class="book-placeholder non-fiction-1">
+                            <span>Sapiens</span>
+                        </div>
+                        <div class="book-overlay">
+                            <button class="add-to-cart" data-title="Sapiens" data-price="59.90">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                            <button class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Não-Ficção</span>
+                        <h3 class="book-title">Sapiens: Uma Breve História da Humanidade</h3>
+                        <p class="book-author">Yuval Noah Harari</p>
+                        <div class="book-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.7)</span>
+                        </div>
+                        <div class="book-footer">
+                            <span class="book-price">R$ 59,90</span>
+                            <span class="book-status available">Em estoque</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Book 3 -->
+                <article class="book-card" data-category="classicos">
+                    <div class="book-badge">Best-seller</div>
+                    <div class="book-image">
+                        <div class="book-placeholder classic-1">
+                            <span>Dom Casmurro</span>
+                        </div>
+                        <div class="book-overlay">
+                            <button class="add-to-cart" data-title="Dom Casmurro" data-price="34.90">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                            <button class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Clássicos</span>
+                        <h3 class="book-title">Dom Casmurro</h3>
+                        <p class="book-author">Machado de Assis</p>
+                        <div class="book-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="book-footer">
+                            <span class="book-price">R$ 34,90</span>
+                            <span class="book-status available">Em estoque</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Book 4 -->
+                <article class="book-card" data-category="tecnologia">
+                    <div class="book-image">
+                        <div class="book-placeholder tech-1">
+                            <span>Clean Code</span>
+                        </div>
+                        <div class="book-overlay">
+                            <button class="add-to-cart" data-title="Clean Code" data-price="89.90">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                            <button class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Tecnologia</span>
+                        <h3 class="book-title">Clean Code: Código Limpo</h3>
+                        <p class="book-author">Robert C. Martin</p>
+                        <div class="book-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.9)</span>
+                        </div>
+                        <div class="book-footer">
+                            <span class="book-price">R$ 89,90</span>
+                            <span class="book-status low">Poucas unidades</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Book 5 -->
+                <article class="book-card" data-category="ficcao">
+                    <div class="book-image">
+                        <div class="book-placeholder fiction-2">
+                            <span>1984</span>
+                        </div>
+                        <div class="book-overlay">
+                            <button class="add-to-cart" data-title="1984" data-price="42.90">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                            <button class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Ficção</span>
+                        <h3 class="book-title">1984</h3>
+                        <p class="book-author">George Orwell</p>
+                        <div class="book-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="book-footer">
+                            <span class="book-price">R$ 42,90</span>
+                            <span class="book-status available">Em estoque</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Book 6 -->
+                <article class="book-card" data-category="nao-ficcao">
+                    <div class="book-badge">Oferta</div>
+                    <div class="book-image">
+                        <div class="book-placeholder non-fiction-2">
+                            <span>Atomic Habits</span>
+                        </div>
+                        <div class="book-overlay">
+                            <button class="add-to-cart" data-title="Atomic Habits" data-price="49.90">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                            <button class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Não-Ficção</span>
+                        <h3 class="book-title">Hábitos Atômicos</h3>
+                        <p class="book-author">James Clear</p>
+                        <div class="book-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(4.9)</span>
+                        </div>
+                        <div class="book-footer">
+                            <span class="book-price">R$ 49,90</span>
+                            <span class="book-status available">Em estoque</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Book 7 -->
+                <article class="book-card" data-category="classicos">
+                    <div class="book-image">
+                        <div class="book-placeholder classic-2">
+                            <span>Orgulho e Preconceito</span>
+                        </div>
+                        <div class="book-overlay">
+                            <button class="add-to-cart" data-title="Orgulho e Preconceito" data-price="29.90">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                            <button class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Clássicos</span>
+                        <h3 class="book-title">Orgulho e Preconceito</h3>
+                        <p class="book-author">Jane Austen</p>
+                        <div class="book-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="book-footer">
+                            <span class="book-price">R$ 29,90</span>
+                            <span class="book-status available">Em estoque</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Book 8 -->
+                <article class="book-card" data-category="tecnologia">
+                    <div class="book-image">
+                        <div class="book-placeholder tech-2">
+                            <span>O Algoritmo Mestre</span>
+                        </div>
+                        <div class="book-overlay">
+                            <button class="add-to-cart" data-title="O Algoritmo Mestre" data-price="69.90">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                            <button class="quick-view">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Tecnologia</span>
+                        <h3 class="book-title">O Algoritmo Mestre</h3>
+                        <p class="book-author">Pedro Domingos</p>
+                        <div class="book-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.6)</span>
+                        </div>
+                        <div class="book-footer">
+                            <span class="book-price">R$ 69,90</span>
+                            <span class="book-status available">Em estoque</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Section -->
+    <section class="featured" id="destaques">
+        <div class="container">
+            <div class="featured-grid">
+                <div class="featured-content">
+                    <span class="section-tag">Destaque da Semana</span>
+                    <h2 class="featured-title">O Senhor dos Anéis: A Sociedade do Anel</h2>
+                    <p class="featured-author">J.R.R. Tolkien</p>
+                    <p class="featured-text">A jornada épica começa na Comarca. Frodo Bolseiro deve destruir o Um Anel para salvar a Terra-média das trevas de Sauron. Uma obra-prima da literatura fantástica que definiu o gênero.</p>
+                    <div class="featured-price">
+                        <span class="old-price">R$ 79,90</span>
+                        <span class="new-price">R$ 59,90</span>
+                    </div>
+                    <div class="featured-actions">
+                        <button class="btn btn-primary add-to-cart" data-title="O Senhor dos Anéis" data-price="59.90">
+                            <i class="fas fa-shopping-cart"></i> Adicionar ao Carrinho
+                        </button>
+                        <button class="btn btn-outline">Ver Detalhes</button>
+                    </div>
+                </div>
+                <div class="featured-image">
+                    <div class="featured-book">
+                        <div class="book-spine-large"></div>
+                        <div class="book-cover-large">
+                            <div class="book-art"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Fique por Dentro das Novidades</h2>
+                    <p>Receba recomendações exclusivas e ofertas especiais diretamente no seu e-mail.</p>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Seu melhor e-mail" required>
+                    <button type="submit" class="btn btn-primary">Inscrever-se</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="sobre">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="fas fa-book-open"></i>
+                        <span>Livraria Aurora</span>
+                    </a>
+                    <p>Conectando leitores com histórias extraordinárias desde 2020. Nossa missão é inspirar e transformar vidas através da leitura.</p>
+                    <p>Iago Augusto Alves Leite</p>
+                    <p>SENAC- DF</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Categorias</h3>
+                    <ul>
+                        <li><a href="#">Ficção</a></li>
+                        <li><a href="#">Não-Ficção</a></li>
+                        <li><a href="#">Clássicos</a></li>
+                        <li><a href="#">Tecnologia</a></li>
+                        <li><a href="#">Infantil</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Institucional</h3>
+                    <ul>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Nossa História</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Carreiras</a></li>
+                        <li><a href="#">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Ajuda</h3>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Entregas</a></li>
+                        <li><a href="#">Devoluções</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Livraria Aurora. Todos os direitos reservados.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fas fa-barcode"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Seu Carrinho</h3>
+                <button class="close-cart"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">Seu carrinho está vazio</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">R$ 0,00</span>
+                </div>
+                <button class="btn btn-primary btn-full">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Item adicionado ao carrinho!</span>
+    </div>
+
+    <script>
+        // Mobile Menu
+        const mobileBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+
+        mobileBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Filter Books
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const bookCards = document.querySelectorAll('.book-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+
+                bookCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                        setTimeout(() => card.style.opacity = '1', 10);
+                    } else {
+                        card.style.opacity = '0';
+                        setTimeout(() => card.style.display = 'none', 300);
+                    }
+                });
+            });
+        });
+
+        // Cart Functionality
+        let cart = [];
+        const cartModal = document.getElementById('cartModal');
+        const cartItems = document.getElementById('cartItems');
+        const cartTotal = document.getElementById('cartTotal');
+        const cartCount = document.querySelector('.cart-count');
+        const toast = document.getElementById('toast');
+
+        document.querySelector('.cart-btn').addEventListener('click', () => {
+            cartModal.classList.add('active');
+        });
+
+        document.querySelector('.close-cart').addEventListener('click', () => {
+            cartModal.classList.remove('active');
+        });
+
+        document.querySelectorAll('.add-to-cart').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const title = btn.getAttribute('data-title');
+                const price = parseFloat(btn.getAttribute('data-price'));
+
+                const existingItem = cart.find(item => item.title === title);
+                if (existingItem) {
+                    existingItem.quantity++;
+                } else {
+                    cart.push({ title, price, quantity: 1 });
+                }
+
+                updateCart();
+                showToast(`${title} adicionado ao carrinho!`);
+            });
+        });
+
+        function updateCart() {
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<p class="empty-cart">Seu carrinho está vazio</p>';
+                cartCount.textContent = '0';
+                cartTotal.textContent = 'R$ 0,00';
+                return;
+            }
+
+            let html = '';
+            let total = 0;
+            let count = 0;
+
+            cart.forEach((item, index) => {
+                total += item.price * item.quantity;
+                count += item.quantity;
+                html += `
+                    <div class="cart-item">
+                        <div class="cart-item-info">
+                            <h4>${item.title}</h4>
+                            <span>R$ ${item.price.toFixed(2).replace('.', ',')}</span>
+                        </div>
+                        <div class="cart-item-actions">
+                            <button onclick="updateQuantity(${index}, -1)">-</button>
+                            <span>${item.quantity}</span>
+                            <button onclick="updateQuantity(${index}, 1)">+</button>
+                            <button onclick="removeItem(${index})" class="remove-btn"><i class="fas fa-trash"></i></button>
+                        </div>
+                    </div>
+                `;
+            });
+
+            cartItems.innerHTML = html;
+            cartCount.textContent = count;
+            cartTotal.textContent = `R$ ${total.toFixed(2).replace('.', ',')}`;
+        }
+
+        window.updateQuantity = function(index, change) {
+            cart[index].quantity += change;
+            if (cart[index].quantity <= 0) {
+                cart.splice(index, 1);
+            }
+            updateCart();
+        };
+
+        window.removeItem = function(index) {
+            cart.splice(index, 1);
+            updateCart();
+        };
+
+        function showToast(message) {
+            document.getElementById('toastMessage').textContent = message;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 3000);
+        }
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    navMenu.classList.remove('active');
+                }
+            });
+        });
+
+        // Header Scroll Effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
